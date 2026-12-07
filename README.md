@@ -10,11 +10,11 @@
 
 ### <img align="left" alt="michaeljudelarocca DEV" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/dev-dot-to.svg" /> Latest DEV blog posts 📝 
 <!-- BLOG-POST-LIST:START -->
+- [When Your Gatsby Blog Breaks After Months of Inactivity](https://dev.to/michaellarocca/when-your-gatsby-blog-breaks-after-months-of-inactivity-3hc)
 - [Using Microsoft Copilot as a VBA Development Partner](https://dev.to/michaellarocca/using-microsoft-copilot-as-a-vba-development-partner-17gf)
 - [Learn to Code with Scrimba: From Beginner to Hired](https://dev.to/michaellarocca/learn-to-code-with-scrimba-from-beginner-to-hired-4cd6)
 - [Turning Learning Into Opportunity: Social Media Strategies from Marko Denic](https://dev.to/michaellarocca/turning-learning-into-opportunity-social-media-strategies-from-marko-denic-25je)
 - [Learn to Code for Free and Land Your First Developer Job](https://dev.to/michaellarocca/learn-to-code-for-free-and-land-your-first-developer-job-kh0)
-- [Micro-Frontends: What They Are and Why You Should Use Them](https://dev.to/michaellarocca/micro-frontends-what-they-are-and-why-you-should-use-them-4h95)
 <!-- BLOG-POST-LIST:END -->
 
 ---
